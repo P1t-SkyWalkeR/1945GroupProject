@@ -1,0 +1,124 @@
+1
+00:00:01,399 --> 00:00:02,591
+It's 2 a.m.
+
+2
+00:00:02,571 --> 00:00:04,411
+Add/drop closes tomorrow.
+
+3
+00:00:04,391 --> 00:00:08,226
+And you still can't decide: which course is actually right for you?
+
+4
+00:00:09,126 --> 00:00:13,054
+The answers are out there, buried in 3,000 student reviews.
+
+5
+00:00:13,034 --> 00:00:16,657
+Long, messy, in two languages, and they don't agree.
+
+6
+00:00:16,637 --> 00:00:18,677
+One says: “Webwork only.”
+
+7
+00:00:18,657 --> 00:00:21,207
+Another says: “Really time consuming.”
+
+8
+00:00:21,187 --> 00:00:23,474
+Same course. Who do you believe?
+
+9
+00:00:24,174 --> 00:00:28,470
+What if an AI could read every single review for you, and still show its work?
+
+10
+00:00:28,450 --> 00:00:30,601
+Meet UST Course Vibe Match.
+
+11
+00:00:32,201 --> 00:00:38,268
+A large language model read all 3,070 reviews across 150 courses,
+
+12
+00:00:38,248 --> 00:00:40,727
+and turned each one into 13 dimensions:
+
+13
+00:00:40,707 --> 00:00:44,768
+workload, memorization, grading, group work, and more.
+
+14
+00:00:45,668 --> 00:00:49,615
+But we don't just trust it. Our rule: no quote, no label.
+
+15
+00:00:49,595 --> 00:00:52,632
+Every rating must point to a student's exact words.
+
+16
+00:00:52,612 --> 00:00:56,995
+And if a review never mentions something, the answer is “unknown”, not “low”.
+
+17
+00:00:57,895 --> 00:01:00,250
+Then we put the AI on trial.
+
+18
+00:01:00,230 --> 00:01:02,851
+Keyword rules cross-examined its answers.
+
+19
+00:01:02,831 --> 00:01:05,048
+Teammates label a sample by hand.
+
+20
+00:01:05,028 --> 00:01:08,052
+And the classic models from our course tried to copy it.
+
+21
+00:01:08,032 --> 00:01:11,527
+The best one scored a macro-F1 of only about 0.4.
+
+22
+00:01:11,507 --> 00:01:13,764
+Reading reviews is harder than it looks.
+
+23
+00:01:14,664 --> 00:01:18,843
+The result: 415 course and instructor profiles.
+
+24
+00:01:18,823 --> 00:01:24,090
+Each one shows a score, how many reviews support it, and a warning when students disagree.
+
+25
+00:01:24,070 --> 00:01:29,865
+Like Calculus I. The workload? Manageable. Teaching and grading? Students are split.
+
+26
+00:01:30,865 --> 00:01:33,903
+So tonight, you don't need 47 tabs.
+
+27
+00:01:33,883 --> 00:01:37,357
+Open Vibe Match. Set how much workload you can handle.
+
+28
+00:01:37,337 --> 00:01:41,325
+Say what you want: no midterm, no final, a project.
+
+29
+00:01:41,305 --> 00:01:44,405
+Get a ranked shortlist, with every match explained.
+
+30
+00:01:44,385 --> 00:01:47,732
+And a heads-up when a course expects background knowledge.
+
+31
+00:01:47,712 --> 00:01:51,719
+UST Course Vibe Match. Know the vibe before you enroll.
+
